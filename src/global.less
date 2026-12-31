@@ -119,6 +119,11 @@ ol {
   }
 }
 
+// Keep CKEditor balloons above Ant Design modals, regardless of stylesheet order.
+:root:root {
+  --ck-z-panel: 1100;
+}
+
 .ck-editor-wrapper {
   border: 1px solid #d9d9d9;
   border-radius: 6px;
